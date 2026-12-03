@@ -1,0 +1,18 @@
+EXECUTION ORDER
+===============
+
+Run the files in the sql/ folder in this order:
+
+1. 01_database_creation.sql
+2. 02_table_creation.sql
+3. 03_sample_data.sql
+4. 04_views.sql
+5. 05_triggers.sql
+6. 06_stored_procedures.sql
+7. 07_queries.sql
+8. 08_issue_return_tracking.sql
+9. 09_test_cases.sql
+
+Notes:
+- Files 01 to 06 are the setup and must run first, in order.
+- Files 08 and 09 change the data. To repeat them, run again from 01.
